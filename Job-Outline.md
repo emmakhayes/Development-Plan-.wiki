@@ -5,8 +5,8 @@
  
 
 
-
 **Overview:** - Need to bring in title once decided
+
 Trifecta of project manager, operational lead, and business liaison. Network within the organization and across technology teams to maintain and nurture strong relationships that can feed the innovation pipeline for Kobie. Play a key role alongside IT leaders in transforming how IT interacts with our stakeholders. The individual will surface, stimulate and shape business demands of IT projects and services to gain optimum business value on behalf of external and internal IT business stakeholders. She will develop a trusting and strategic partnership, and offer consultative support to all stakeholders. She will continuously seek opportunities to support strategic transformation in planning, implementing, and evaluating better business practices to produce strong program results and meaningful outcomes.
 
 **Project Management Responsibilities:**
@@ -37,18 +37,16 @@ o	Align with IT leaders to validate assumed business benefits, risks and costs, 
 -	Facilitate and assist in providing training and development to increase end-user understanding of tools, software, processes and solutions.
 -	Closely partner with the CIO, her leadership team and business partners in creating the strategy and
 
-**Qualifications and Skills: **
+**Qualifications and Skills:**
+
+
 You will be a highly organized, self-starter with executive presence, grace under pressure, and the ability to inspire others to greatness.
-Closely partner with the CIO, her leadership team and business partners in creating the strategy and
+Closely partner with IT leadership and stakeholders within business to gather visions and create strategies. 
 
 
 
 
-
-
-
-
-Experience 
+**Experience** 
 -	5-7 years in a team lead/ Management Role 
 -	8+ Years working with IT 
 -	6+ years in a project management role 
