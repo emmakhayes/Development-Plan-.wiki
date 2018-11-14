@@ -29,8 +29,8 @@ o	Retrospectives and Action Items
 -	create excitement on key initiatives and updates from the IT&S organization, including company and IT&S All Hands.
 
 **Business Responsibilities:** 
--	Serve as the central point of the organization for the CIO, to ensure efficiency and effectiveness of strategic operational rhythms that include and are not limited to:  strategic planning process, monthly business operating reviews, organizational health scorecards and KPI’s, OKR tracking and reporting, and leadership management meetings. Ensure the CIO and her leadership team are fully briefed and prepared for key deliverables and business activities, including research, presentation creation, executive briefings, financial reviews, board materials, monthly business reviews, and annual planning.
--	
+-	Serve as the central point of the organization for the CIO, to ensure efficiency and effectiveness of strategic operational rhythms that include and are not limited to:  strategic planning process, monthly business operating reviews, organizational health scorecards and KPI’s, tracking and reporting, and leadership management meetings. Ensure IT leadership teams are fully briefed and prepared for key business activities, including research, presentation creation, executive briefings, financial reviews, board materials, monthly business reviews, and annual planning.
+
 -	Facilitate meetings across teams to assist in the creation of roadmap definitions, management, and delivery. 
 -	Evaluate high potential technologies through demonstrations, prototypes, and proof of concept projects to validate fit for purpose, 
 o	Align with IT leaders to validate assumed business benefits, risks and costs, and reduce technical uncertainty.
