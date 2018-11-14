@@ -12,7 +12,7 @@ The Sr. IT Operations Manager is a trifecta combination of a project manager, an
 
 -	Facilitate the creation and execution of IT involved project roadmaps – respectfully gathering influences and bringing all ideas together so team can formulate best strategy. 
 -	Represent team and strive to maintain their reputation and be held responsible for helping team meet the IT demands of the global organization- handle negotiation if ask is unreasonable or does not have business or IT value. 
--	Be a SME and be capable to knowledgeably speak to all IT processes and current tasks or projects.  Act as the IT subject matter expert of IT (Corporate and local) portfolio and ensure all requests and projects align with IT strageys and Kobie's goals.
+-       Become a Subject Matter Expert of the IT portfolio and be capable to knowledgeably speak to all IT processes and current tasks or projects. Help ensure all requests and projects align with IT strategies as well as Kobie's goals.
 -	
 
 **Operational IT Responsibilities:**
