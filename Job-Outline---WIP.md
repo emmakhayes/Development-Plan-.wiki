@@ -1,23 +1,24 @@
 **Decide on a Title:**
- 1. Sr. Manager – IT Operations
+ 1. Sr. IT Operations Manager 
  2. Manager of Business Strategy and IT Operations
  3. Information Technology Business Relationship Manager
  
 
+**Overview:** 
 
-**Overview:** - Need to bring in title once decided
-
-Trifecta of project manager, operational lead, and business liaison. Network within the organization and across technology teams to maintain and nurture strong relationships that can feed the innovation pipeline for Kobie. Play a key role alongside IT leaders in transforming how IT interacts with our stakeholders. The individual will surface, stimulate and shape business demands of IT projects and services to gain optimum business value on behalf of external and internal IT business stakeholders. She will develop a trusting and strategic partnership, and offer consultative support to all stakeholders. She will continuously seek opportunities to support strategic transformation in planning, implementing, and evaluating better business practices to produce strong program results and meaningful outcomes.
+The Sr. IT Operations Manager is a trifecta of project manager, operational lead, and business liaison. This position will play a key role alongside IT leaders in transforming how IT interacts with our stakeholders. The Sr. IT Operations Manager will network within the organization and across technology teams to maintain and nurture strong relationships that can feed the innovation pipeline for Kobie.  The individual will surface, stimulate and shape business demands of IT projects and services to gain optimum business value on behalf of external and internal IT business stakeholders. She will develop a trusting and strategic partnership, and offer consultative support to all stakeholders.
 
 **Project Management Responsibilities:**
 -	Facilitate creation, management, and execution of IT department roadmaps – respectfully taking influences and bringing all ideas together so team can formulate best strategy. 
 -	Represent team and strive to maintain their (face value) and be held responsible for helping team meet the IT demands of the global organization- negotiation if ask is unreasonable or does not have business or IT value. 
 -	Network across Kobie and technology teams to maintain and nurture strong relationships that can feed the innovation pipeline for organization.Be a SME and be capable to knowledgeably speak to all IT processes and current tasks or projects.  Act as the IT subject matter expert of IT (Corporate and local) portfolio and ensure all requests and projects align with IT and Beacon’s strategy.
 -	Provides documentation and evaluation throughout all phases of the project to ensure alignment with goals Lead and manage the project as per plan to ensure desired business benefits.
+
 **Operational IT Responsibilities:**
 -	Create project charters, project plan, budget and communication plan help identify opportunities for automation, cost savings, and service quality improvements. 
--	Metrics
+-  She will continuously seek opportunities to support strategic transformation in planning, implementing, and evaluating better business practices to produce strong program results and meaningful outcomes.
 -	Through collaboration identify, track, evaluate, assist in implement and optimize new and emerging technologies to fulfill Kobie’s business needs
+-	Metrics Metrics Metrics 
 o	Focused on cross team engagement with IT
 o	 Aimed at revenue generation and wasted time 
 -	Facilitate discussions between IT & rest of project stakeholders to arrive at an opportunity / solution. 
