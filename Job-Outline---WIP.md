@@ -52,20 +52,20 @@ Closely partner with IT leadership and stakeholders within business to gather vi
 
 **Experience** 
 -	8+ Years working in IT Industry 
+- 6 + years in a system administrator role
 -	5+ years in a team lead/ Management Role 
 -	6+ years in a project management role 
 
 
 -	Strong collaboration and interpersonal skills. 
--	Must have self-accountability and show strong initiatives
 -	You will be a highly organized, self-starter with executive presence, and the ability to inspire others. 
 -	You have successfully lead many implementations both hardware and software at the enterprise level. From the design stages through the operational and support stages. 
 - Ability to comprehend and anticipate direction of stakeholders’ needs, identify opportunities and make recommendations to support the desired future state.
 
 
 Responsibilities: 
-- create excitement on key initiatives and updates from the IT&S organization
-Facilitate alignment between business stakeholders and IT enablement, providing cross-department visibility into demand, operational support, budget/resource allocation, enterprise solutions, and execution of key projects.
-Maintain current knowledge of company strategic objectives, product offerings, platform/system enhancements, and any industry, legislative, or regulatory changes that may impact the IT portfolio of products and services.
-Negotiate, listen, mitigate conflict, build alliances and achieve desired results using strong interpersonal and diplomacy skills.
+- create excitement on key initiatives and updates from the IT Organization. 
+- Facilitate alignment of business stakeholders and IT teams, providing cross-department visibility into demand, operational support, enterprise solutions, and execution of key projects.
+- Maintain current knowledge of company strategic objectives, product offerings, platform/system enhancements, and any industry changes that may impact the IT portfolio of products and services.
+
 
