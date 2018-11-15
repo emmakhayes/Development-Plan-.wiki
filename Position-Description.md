@@ -32,7 +32,7 @@ The Sr. IT Operations Manager is a trifecta combination of a project manager, an
 -	Track potential emerging technologies relative to their alignment with corporate IT strategy, client business objectives, business needs, business benefit and technology risk. 
 -	Facilitate and assist in providing training and development to increase end-user understanding of tools, software, processes and solutions.
 
-**Qualifications and Skills:**
+
 
 **Experience** 
 -	8+ Years working in IT Industry 
@@ -40,6 +40,7 @@ The Sr. IT Operations Manager is a trifecta combination of a project manager, an
 -	5+ years in a team lead/ Management Role 
 -	Possess strong collaboration and interpersonal skills. 
 
+**Qualifications and Skills:**
 
 - You will be a highly organized, self-starter with executive presence, grace under pressure, and the ability to inspire others to greatness.
 - Closely partner with IT leadership and stakeholders within business to gather visions and create strategies. 
