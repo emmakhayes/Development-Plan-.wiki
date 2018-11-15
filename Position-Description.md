@@ -22,7 +22,8 @@ The Sr. IT Operations Manager is a trifecta combination of a project manager, an
 -	Create project charters, project plan, and communication plan help identify opportunities for automation, cost savings, and service quality improvements. 
 
 **Business Responsibilities:** 
--       Align with IT leaders to validate assumed business benefits, risks and costs, and reduce technical uncertainty.
+
+-      Align with IT leaders to validate assumed business benefits, risks and costs, and reduce technical uncertainty.
 -	Serve as the central point of the organization for IT needs to ensure efficiency and effectiveness of strategic operational rhythms that include and are not limited to:  strategic planning process, monthly business operating reviews, organizational health scorecards and KPI’s, tracking and reporting, and leadership management meetings. Ensure IT leadership teams are fully briefed and prepared for key business activities, including research, presentation creation, executive briefings, financial reviews, board materials, monthly business reviews, and annual planning.
 -	Facilitate meetings across teams to assist in the creation of roadmap definitions, management, and delivery of tasks. 
 -	Evaluate high potential technologies through demonstrations, prototypes, and proof of concept projects to validate fit for purpose. 
@@ -32,8 +33,10 @@ The Sr. IT Operations Manager is a trifecta combination of a project manager, an
 
 **Qualifications and Skills:**
 
-You will be a highly organized, self-starter with executive presence, grace under pressure, and the ability to inspire others to greatness.
-Closely partner with IT leadership and stakeholders within business to gather visions and create strategies. 
+- You will be a highly organized, self-starter with executive presence, grace under pressure, and the ability to inspire others to greatness.
+- Closely partner with IT leadership and stakeholders within business to gather visions and create strategies. 
+-	You have successfully lead many implementations both hardware and software at the enterprise level. From the design stages through the operational and support stages. 
+- Ability to comprehend and anticipate direction of stakeholders’ needs, identify opportunities and make recommendations to support the desired future state.
 
 
 **Experience** 
@@ -41,9 +44,9 @@ Closely partner with IT leadership and stakeholders within business to gather vi
 - 6 + years in a system administrator role
 -	5+ years in a team lead/ Management Role 
 -	Possess strong collaboration and interpersonal skills. 
--	You will be a highly organized, self-starter with executive presence, and the ability to inspire others. 
--	You have successfully lead many implementations both hardware and software at the enterprise level. From the design stages through the operational and support stages. 
-- Ability to comprehend and anticipate direction of stakeholders’ needs, identify opportunities and make recommendations to support the desired future state.
+
+
+
 
 
 **Responsibilities: **
