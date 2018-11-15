@@ -11,21 +11,22 @@ The Sr. IT Operations Manager is a trifecta of a project manager, an operational
 **Project Management Responsibilities:**
 
 -	Facilitate the creation and execution of IT involved project roadmaps – respectfully gathering influences and bringing all ideas together so team can formulate best strategy. 
--	Represent team and strive to maintain their reputation and be held responsible for helping team meet the IT demands of the global organization- handle negotiation if ask is unreasonable or does not have business or IT value.
-- Become a Subject Matter Expert of the IT portfolio and be capable to knowledgeably speak to all IT processes and current tasks or projects. Help ensure all IT requests and projects align with IT strategies as well as Kobie's goals.
+-	Represent team and strive to maintain their reputation and be held responsible to guide team to meet the IT demands of the organization- handle negotiation if requirements are unreasonable or does not have business or IT value.
+- Become a Subject Matter Expert of the IT portfolio and be able to intelligently speak to all IT processes and current tasks or projects. Help ensure all IT requests and projects align with IT strategies as well as Kobie's goals.
 
 
 **Operational IT Responsibilities:**
 
 -  Seek opportunities to support strategic transformation in planning, implementing, and evaluating better business practices to produce strong program results and meaningful outcomes.
-- Handle JIRA admin needs and keep workflow as efficient as can be by producing regularly shared reporting around KPI's and continue monitoring overtime to ensure company goals and promote visibility throughout organization. 
+- Handle JIRA administrator needs and keep workflow as efficient as can be by producing regularly shared reporting around KPI's and continue monitoring overtime to ensure company goals and promote visibility throughout organization. 
 - Spearhead standardization through evaluation and documentation efforts throughout all phases of projects to ensure alignment with goals.
 -	Create project charters, project plan, and communication plan help identify opportunities for automation, cost savings, and service quality improvements. 
 
 **Business Responsibilities:** 
 
 - Align with IT leaders to validate assumed business benefits, risks and costs, and reduce technical uncertainty.
--	Serve as the central point of the organization for IT needs to ensure efficiency and effectiveness of strategic operational rhythms that include and are not limited to:  strategic planning process, monthly business operating reviews, organizational health scorecards and KPI’s, tracking and reporting, and leadership management meetings. Ensure IT leadership teams are fully briefed and prepared for key business activities, including research, presentation creation, executive briefings, financial reviews, board materials, monthly business reviews, and annual planning.
+-	Serve as the central point of the organization for IT needs. 
+- Ensure efficiency and effectiveness of strategic operational rhythms that include and are not limited to:  strategic planning process, monthly business operating reviews, organizational health scorecards and KPI’s, tracking and reporting, and leadership management meetings. Ensure IT leadership teams are fully briefed and prepared for key business activities, including research, presentation creation, executive briefings, financial reviews, board materials, monthly business reviews, and annual planning.
 -	Facilitate meetings across teams to assist in the creation of roadmap definitions, management, and delivery of tasks. 
 -	Evaluate high potential technologies through demonstrations, prototypes, and proof of concept projects to validate fit for purpose. 
 
