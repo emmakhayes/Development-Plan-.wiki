@@ -60,9 +60,11 @@ Closely partner with IT leadership and stakeholders within business to gather vi
 -	Must have self-accountability and show strong initiatives
 -	You will be a highly organized, self-starter with executive presence, and the ability to inspire others. 
 -	You have successfully lead many implementations both hardware and software at the enterprise level. From the design stages through the operational and support stages. 
--	create excitement on key initiatives and updates from the IT&S organization, including company and IT&S All Hands.
+- Ability to comprehend and anticipate direction of stakeholders’ needs, identify opportunities and make recommendations to support the desired future state.
+
+
 Responsibilities: 
-Understand and anticipate direction of stakeholders’ needs, identify opportunities and make recommendations to support the desired future state.
+- create excitement on key initiatives and updates from the IT&S organization
 Facilitate alignment between business stakeholders and IT enablement, providing cross-department visibility into demand, operational support, budget/resource allocation, enterprise solutions, and execution of key projects.
 Maintain current knowledge of company strategic objectives, product offerings, platform/system enhancements, and any industry, legislative, or regulatory changes that may impact the IT portfolio of products and services.
 Negotiate, listen, mitigate conflict, build alliances and achieve desired results using strong interpersonal and diplomacy skills.
