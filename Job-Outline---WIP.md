@@ -5,7 +5,6 @@
  
 
 **Overview:** 
-
 The Sr. IT Operations Manager is a trifecta combination of a project manager, an operational lead, and a business liaison. This position will play a key role alongside IT leaders in transforming how IT interacts with our stakeholders. The Sr. IT Operations Manager will network within the organization and across technology teams to maintain and nurture strong relationships that can feed the innovation pipeline for Kobie.  The individual will surface, stimulate and shape business demands of IT projects and services to gain optimum business value on behalf of external and internal IT business stakeholders. 
 
 **Project Management Responsibilities:**
@@ -16,21 +15,10 @@ The Sr. IT Operations Manager is a trifecta combination of a project manager, an
 
 
 **Operational IT Responsibilities:**
-
-- Spearhead standardization through evaluation and documentation efforts throughout all phases of projects to ensure alignment with goals. Lead and manage the project as per plan to ensure desired business benefits.
-- JIRA Administrator responsibilities 
+-  Seek opportunities to support strategic transformation in planning, implementing, and evaluating better business practices to produce strong program results and meaningful outcomes.
+- Handle JIRA admin needs and keep workflow as efficient as can be by producing reporting around KPI's and monitoring overtime to ensure company goals and promote visibility throughout organization. 
+- Spearhead standardization through evaluation and documentation efforts throughout all phases of projects to ensure alignment with goals.
 -	Create project charters, project plan, and communication plan help identify opportunities for automation, cost savings, and service quality improvements. 
--  She will continuously seek opportunities to support strategic transformation in planning, implementing, and evaluating better business practices to produce strong program results and meaningful outcomes.
--	Through collaboration identify, evaluate, and assist in implementation of new and emerging technologies to fulfill Kobie’s business needs
--	Produce Metrics around current KPIs, team efforts, and projects to promote visibility throughout organization.
-o	Focused on cross team engagement with IT
-o	 Aimed at revenue generation and wasted time 
--	Facilitate discussions between IT & rest of project stakeholders to arrive at an opportunity / solution. 
-o	Effective Requirements Gathering 
-o	Manage backlog and hold Refinements as needed 
-o	Retrospectives and Action Items 
--	Collaborate as needed across organization to ensure IT alignment of project scope to business goals and supports development processes.
--	create excitement on key initiatives and updates from the IT&S organization, including company and IT&S All Hands.
 
 **Business Responsibilities:** 
 -	Serve as the central point of the organization for the CIO, to ensure efficiency and effectiveness of strategic operational rhythms that include and are not limited to:  strategic planning process, monthly business operating reviews, organizational health scorecards and KPI’s, tracking and reporting, and leadership management meetings. Ensure IT leadership teams are fully briefed and prepared for key business activities, including research, presentation creation, executive briefings, financial reviews, board materials, monthly business reviews, and annual planning.
