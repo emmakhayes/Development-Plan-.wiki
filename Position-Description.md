@@ -5,6 +5,7 @@
  
 
 **Overview:** 
+
 The Sr. IT Operations Manager is a trifecta combination of a project manager, an operational lead, and a business liaison. This position will play a key role alongside IT leaders in transforming how IT interacts with our stakeholders. The Sr. IT Operations Manager will network within the organization and across technology teams to maintain and nurture strong relationships that can feed the innovation pipeline for Kobie.  The individual will surface, stimulate and shape business demands of IT projects and services to gain optimum business value on behalf of external and internal IT business stakeholders. 
 
 **Project Management Responsibilities:**
@@ -23,7 +24,7 @@ The Sr. IT Operations Manager is a trifecta combination of a project manager, an
 
 **Business Responsibilities:** 
 
--      Align with IT leaders to validate assumed business benefits, risks and costs, and reduce technical uncertainty.
+- Align with IT leaders to validate assumed business benefits, risks and costs, and reduce technical uncertainty.
 -	Serve as the central point of the organization for IT needs to ensure efficiency and effectiveness of strategic operational rhythms that include and are not limited to:  strategic planning process, monthly business operating reviews, organizational health scorecards and KPI’s, tracking and reporting, and leadership management meetings. Ensure IT leadership teams are fully briefed and prepared for key business activities, including research, presentation creation, executive briefings, financial reviews, board materials, monthly business reviews, and annual planning.
 -	Facilitate meetings across teams to assist in the creation of roadmap definitions, management, and delivery of tasks. 
 -	Evaluate high potential technologies through demonstrations, prototypes, and proof of concept projects to validate fit for purpose. 
@@ -33,12 +34,6 @@ The Sr. IT Operations Manager is a trifecta combination of a project manager, an
 
 **Qualifications and Skills:**
 
-- You will be a highly organized, self-starter with executive presence, grace under pressure, and the ability to inspire others to greatness.
-- Closely partner with IT leadership and stakeholders within business to gather visions and create strategies. 
--	You have successfully lead many implementations both hardware and software at the enterprise level. From the design stages through the operational and support stages. 
-- Ability to comprehend and anticipate direction of stakeholders’ needs, identify opportunities and make recommendations to support the desired future state.
-
-
 **Experience** 
 -	8+ Years working in IT Industry 
 - 6 + years in a system administrator role
@@ -46,14 +41,21 @@ The Sr. IT Operations Manager is a trifecta combination of a project manager, an
 -	Possess strong collaboration and interpersonal skills. 
 
 
-
-
-
-**Responsibilities: **
+- You will be a highly organized, self-starter with executive presence, grace under pressure, and the ability to inspire others to greatness.
+- Closely partner with IT leadership and stakeholders within business to gather visions and create strategies. 
+-	You have successfully lead many implementations both hardware and software at the enterprise level. From the design stages through the operational and support stages. 
+- Ability to comprehend and anticipate direction of stakeholders’ needs, identify opportunities and make recommendations to support the desired future state.
 - Create excitement on key initiatives and updates from the IT Organization. 
 - Facilitate alignment of business stakeholders and IT teams, providing cross-department visibility into demand, operational support, enterprise solutions, and execution of key projects/ tasks.
 - Maintain current knowledge of company strategic objectives, product offerings, platform/system enhancements, and any industry changes that may impact the IT portfolio of products and services.
-- Create workflows and salable processes within our softwares 
+- Create workflows and salable processes within our software 
 - Assist in training efforts across company and be a SME on our internal products and processes. 
+
+
+
+
+
+
+
 
 
