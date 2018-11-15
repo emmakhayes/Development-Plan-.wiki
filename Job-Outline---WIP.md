@@ -51,13 +51,15 @@ Closely partner with IT leadership and stakeholders within business to gather vi
 
 
 **Experience** 
--	5-7 years in a team lead/ Management Role 
--	8+ Years working with IT 
+-	8+ Years working in IT Industry 
+-	5+ years in a team lead/ Management Role 
 -	6+ years in a project management role 
--	Strong collaboration and interpersonal skills, and effectively relay  clear communication across a diverse group of stakeholders. 
--	Must show strong initiatives to collaborate and have self-accountability. 
--	You will be a highly organized, self-starter with executive presence, grace under pressure, and the ability to inspire others to greatness.
--	Has successfully lead a function responsible for software development and support at the enterprise level, and leads through customer experience and design, supported by strong operational excellence. 
+
+
+-	Strong collaboration and interpersonal skills. 
+-	Must have self-accountability and show strong initiatives
+-	You will be a highly organized, self-starter with executive presence, and the ability to inspire others. 
+-	You have successfully lead many implementations both hardware and software at the enterprise level. From the design stages through the operational and support stages. 
 -	create excitement on key initiatives and updates from the IT&S organization, including company and IT&S All Hands.
 Responsibilities: 
 Understand and anticipate direction of stakeholders’ needs, identify opportunities and make recommendations to support the desired future state.
