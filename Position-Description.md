@@ -43,12 +43,11 @@ The Sr. IT Operations Manager is a trifecta combination of a project manager, an
 
 - You will be a highly organized, self-starter with executive presence, grace under pressure, and the ability to inspire others to greatness.
 - Closely partner with IT leadership and stakeholders within business to gather visions and create strategies. 
--	You have successfully lead many implementations both hardware and software at the enterprise level. From the design stages through the operational and support stages. 
+-	You have successfully lead many implementations at the enterprise level from the design stages through the operational and support stages. (both hardware and software) 
 - Ability to comprehend and anticipate direction of stakeholders’ needs, identify opportunities and make recommendations to support the desired future state.
 - Create excitement on key initiatives and updates from the IT Organization. 
 - Facilitate alignment of business stakeholders and IT teams, providing cross-department visibility into demand, operational support, enterprise solutions, and execution of key projects/ tasks.
 - Maintain current knowledge of company strategic objectives, product offerings, platform/system enhancements, and any industry changes that may impact the IT portfolio of products and services.
-- Create workflows and salable processes within our software 
 - Assist in training efforts across company and be a SME on our internal products and processes. 
 
 
