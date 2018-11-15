@@ -15,27 +15,25 @@ The Sr. IT Operations Manager is a trifecta combination of a project manager, an
 
 
 **Operational IT Responsibilities:**
+
 -  Seek opportunities to support strategic transformation in planning, implementing, and evaluating better business practices to produce strong program results and meaningful outcomes.
-- Handle JIRA admin needs and keep workflow as efficient as can be by producing reporting around KPI's and monitoring overtime to ensure company goals and promote visibility throughout organization. 
+- Handle JIRA admin needs and keep workflow as efficient as can be by producing regularly shared reporting around KPI's and continue monitoring overtime to ensure company goals and promote visibility throughout organization. 
 - Spearhead standardization through evaluation and documentation efforts throughout all phases of projects to ensure alignment with goals.
 -	Create project charters, project plan, and communication plan help identify opportunities for automation, cost savings, and service quality improvements. 
 
 **Business Responsibilities:** 
--	Serve as the central point of the organization for the CIO, to ensure efficiency and effectiveness of strategic operational rhythms that include and are not limited to:  strategic planning process, monthly business operating reviews, organizational health scorecards and KPI’s, tracking and reporting, and leadership management meetings. Ensure IT leadership teams are fully briefed and prepared for key business activities, including research, presentation creation, executive briefings, financial reviews, board materials, monthly business reviews, and annual planning.
+-       Align with IT leaders to validate assumed business benefits, risks and costs, and reduce technical uncertainty.
+-	Serve as the central point of the organization for IT needs to ensure efficiency and effectiveness of strategic operational rhythms that include and are not limited to:  strategic planning process, monthly business operating reviews, organizational health scorecards and KPI’s, tracking and reporting, and leadership management meetings. Ensure IT leadership teams are fully briefed and prepared for key business activities, including research, presentation creation, executive briefings, financial reviews, board materials, monthly business reviews, and annual planning.
+-	Facilitate meetings across teams to assist in the creation of roadmap definitions, management, and delivery of tasks. 
+-	Evaluate high potential technologies through demonstrations, prototypes, and proof of concept projects to validate fit for purpose. 
 
--	Facilitate meetings across teams to assist in the creation of roadmap definitions, management, and delivery. 
--	Evaluate high potential technologies through demonstrations, prototypes, and proof of concept projects to validate fit for purpose, 
-o	Align with IT leaders to validate assumed business benefits, risks and costs, and reduce technical uncertainty.
 -	Track potential emerging technologies relative to their alignment with corporate IT strategy, client business objectives, business needs, business benefit and technology risk. 
 -	Facilitate and assist in providing training and development to increase end-user understanding of tools, software, processes and solutions.
 
 **Qualifications and Skills:**
 
-
 You will be a highly organized, self-starter with executive presence, grace under pressure, and the ability to inspire others to greatness.
 Closely partner with IT leadership and stakeholders within business to gather visions and create strategies. 
-
-
 
 
 **Experience** 
