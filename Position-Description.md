@@ -6,7 +6,7 @@
 
 **Overview:** 
 
-The Sr. IT Operations Manager is a trifecta combination of a project manager, an operational lead, and a business liaison. This position will play a key role alongside IT leaders in transforming how IT interacts with our stakeholders. The Sr. IT Operations Manager will network within the organization and across technology teams to maintain and nurture strong relationships that can feed the innovation pipeline for Kobie.  The individual will surface, stimulate and shape business demands of IT projects and services to gain optimum business value on behalf of external and internal IT business stakeholders. 
+The Sr. IT Operations Manager is a trifecta of a project manager, an operational lead, and a business liaison. The Sr. IT Operations Manager will play a key role alongside IT Operations leaders in transforming how IT Operations interacts with our stakeholders. The Sr. IT Operations Manager will network within the organization and across technology teams to maintain and nurture strong relationships that can feed the innovation pipeline for Kobie.  The individual will surface, stimulate and shape business demands of IT Operational projects and services to gain optimum business value on behalf of external and internal IT business stakeholder, Client Services, Business  Development, and Compliance teams.  
 
 **Project Management Responsibilities:**
 
