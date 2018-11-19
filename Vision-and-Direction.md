@@ -1,4 +1,3 @@
- Vision and Direction
 
 	50% Liaison between IT and organization 
 		○ Represent IT in all IT related standups, memos, discussions, and action item takeaways
