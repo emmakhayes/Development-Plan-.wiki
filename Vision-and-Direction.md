@@ -22,7 +22,7 @@
 		○ Portfolio management of  new product and vendor research efforts to assist department- 
 			○ Research potential new products 
 			○ Create proof of concepts that are believed to be valuable to organization 
-			○ Assist in3rd party vendor - Contracts,  SLA's, 
+			○ Assist in 3rd party vendor - Contracts,  SLA's, 
 			○ Portfolio Management
 			
 	20% Training and Career Growth 
